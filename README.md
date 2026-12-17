@@ -1,16 +1,19 @@
-# task1
+# Task 1: Maximum Bid
 
-A new Flutter project.
+A single-screen Flutter app for a mobile application development assignment.
+It shows your current maximum bid, which starts at $100 and rises by $50 each
+time you tap **Increase Bid by $50**.
 
-## Getting Started
+## Run it
 
-This project is a starting point for a Flutter application.
+```bash
+flutter pub get
+flutter run
+```
 
-A few resources to get you started if this is your first Flutter project:
+## Checks
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+```bash
+flutter analyze
+flutter test   # verifies the starting bid and two increments
+```
