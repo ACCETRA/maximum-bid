@@ -11,7 +11,7 @@ class MaximumBid extends StatefulWidget {
   const MaximumBid({super.key});
 
   @override
-  _MaximumBidState createState() => _MaximumBidState();
+  State<MaximumBid> createState() => _MaximumBidState();
 }
 
 class _MaximumBidState extends State<MaximumBid> {
